@@ -1,0 +1,28 @@
+[
+  {
+    "name": "缺失引用",
+    "file": "notes/learning/transfer.md",
+    "append": "\n[[missing-note]]",
+    "error": "缺失引用 missing-note"
+  },
+  {
+    "name": "无效图锚",
+    "file": "notes/learning/transfer.md",
+    "append": "\n[[feedback#missing]]",
+    "error": "无效图锚 feedback#missing"
+  },
+  {
+    "name": "错误 current",
+    "file": "paths/learning/practice.md",
+    "from": "current: transfer",
+    "to": "current: thermostat",
+    "error": "current"
+  },
+  {
+    "name": "重复 ID",
+    "file": "notes/engineering/thermostat.md",
+    "from": "id: thermostat",
+    "to": "id: transfer",
+    "error": "重复 ID transfer"
+  }
+]
